@@ -6,3 +6,6 @@ Simple React frontend app for managing a guest list (single-table system). Uses 
 npm install
 npm run dev
 ```
+
+Contributors and roles are listed in CONTRIBUTORS.md.
+
