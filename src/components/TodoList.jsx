@@ -50,6 +50,10 @@ export default function TodoList() {
     setEditingText('')
   }
 
+  function clearCompleted() {
+    setTodos(prev => prev.filter(t => !t.completed))
+  }
+
   return (
     <div className="todo">
       <form onSubmit={addTodo} className="add-form">
@@ -59,6 +63,9 @@ export default function TodoList() {
 
       <ul className="list">
         {todos.length === 0 && <li className="empty">No to-dos yet</li>}
+        {todos.length > 0 && (
+          <li className="controls"><button onClick={clearCompleted}>Clear completed</button></li>
+        )}
         {todos.map(todo => (
           <li key={todo.id} className={todo.completed ? 'done' : ''}>
             <div className="left">
