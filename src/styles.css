@@ -6,15 +6,34 @@
 }
 *{box-sizing:border-box}
 body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;color:#111}
+
 .app{max-width:900px;margin:32px auto;padding:20px}
 header h1{margin:0 0 6px}
-.guest-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.guest-list .form,.guest-list .list{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
-form input{width:100%;padding:8px;margin-bottom:8px;border:1px solid #e5e7eb;border-radius:6px}
-.buttons{display:flex;gap:8px}
-button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
-button[type="button"]{background:#6b7280}
+
+.todo, .guest-list{display:grid;grid-template-columns:1fr;gap:16px}
+.app header, .app main{background:transparent}
+
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(16,24,40,0.06);
+}
+
+.todo .add-form, .guest-list .form{display:flex;gap:8px;align-items:center}
+.add-form input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e7eb}
+.add-form button{padding:10px 14px;border-radius:8px;background:var(--accent);border:none;color:#fff}
+
+.list{margin-top:8px}
 .list ul{list-style:none;padding:0;margin:0}
-.list li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f1f5f9}
-.list .email{display:block;color:var(--muted);font-size:0.9em}
-.actions button{margin-left:8px;background:#111;color:#fff;padding:6px 8px}
+.list li{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #f3f4f6}
+.list li.done .title{opacity:0.6;text-decoration:line-through}
+.left{display:flex;gap:10px;align-items:center}
+.title{font-weight:500}
+.actions button{margin-left:8px;background:#111;color:#fff;padding:6px 8px;border-radius:6px;border:none}
+.controls{padding:8px 0}
+.empty{color:var(--muted)}
+
+.edit-form{display:flex;gap:8px;align-items:center}
+.edit-form input{padding:8px;border-radius:6px;border:1px solid #e5e7eb}
+
