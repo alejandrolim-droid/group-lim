@@ -1,15 +1,15 @@
 import React from 'react'
-import GuestList from './components/GuestList'
+import TodoList from './components/TodoList'
 
 export default function App() {
   return (
     <div className="app">
       <header>
-        <h1>Guest List</h1>
-        <p>Simple one-table system: guests (CRUD in frontend)</p>
+        <h1>To‑Do List</h1>
+        <p>Simple single-table system: todos (CRUD in frontend)</p>
       </header>
       <main>
-        <GuestList />
+        <TodoList />
       </main>
     </div>
   )
