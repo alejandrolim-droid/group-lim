@@ -1,0 +1,20 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;color:#111}
+.app{max-width:900px;margin:32px auto;padding:20px}
+header h1{margin:0 0 6px}
+.guest-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.guest-list .form,.guest-list .list{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+form input{width:100%;padding:8px;margin-bottom:8px;border:1px solid #e5e7eb;border-radius:6px}
+.buttons{display:flex;gap:8px}
+button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+button[type="button"]{background:#6b7280}
+.list ul{list-style:none;padding:0;margin:0}
+.list li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f1f5f9}
+.list .email{display:block;color:var(--muted);font-size:0.9em}
+.actions button{margin-left:8px;background:#111;color:#fff;padding:6px 8px}
