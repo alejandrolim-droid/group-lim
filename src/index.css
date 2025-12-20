@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;padding:1.5rem;background:#f7f7fb;color:#111}
+.app{max-width:720px;margin:0 auto}
+header h1{margin:0 0 .25rem}
+.todo{background:#fff;border:1px solid #e6e6ee;padding:1rem;border-radius:8px}
+.add-form{display:flex;gap:.5rem;margin-bottom:1rem}
+.add-form input{flex:1;padding:.5rem}
+.add-form button{padding:.5rem 1rem}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-top:1px solid #f0f0f5}
+.list li:first-of-type{border-top:0}
+.left{display:flex;gap:.5rem;align-items:center}
+.title{max-width:420px;word-break:break-word}
+.actions button{margin-left:.5rem}
+.done .title{text-decoration:line-through;color:#888}
+.empty{padding:.5rem;color:#666}
+.edit-form input{padding:.25rem}
+.edit-form button{margin-left:.25rem}
