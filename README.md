@@ -18,3 +18,8 @@ Contributors (commits will show each role):
 
 Notes:
 - This repo is intended for frontend-only demonstration of basic CRUD.
+
+Role trace example (commits are linked to author emails):
+
+- UI polish and docs: Bob UI <bob@example.com>
+- CRUD improvements: Carol Engineer <carol@example.com>
